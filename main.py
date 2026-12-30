@@ -27,7 +27,7 @@ class bodyWidget(QtWidgets.QWidget):
         self.text = QtWidgets.QLabel("", alignment = Qt.AlignCenter)
         
 
-        # loading image file
+        # loading image file - dont be TOO big
         img_label = QtWidgets.QLabel()
         pixmap = QtGui.QPixmap("./assets/1.png")
 
@@ -37,6 +37,8 @@ class bodyWidget(QtWidgets.QWidget):
         img_label.setMaximumWidth(window_width)
         img_label.setMaximumHeight(window_height)
     
+
+        #setting up the layout
         self.layout = QtWidgets.QVBoxLayout(self)
         self.layout.addWidget(self.text)
         self.layout.addWidget(img_label)
